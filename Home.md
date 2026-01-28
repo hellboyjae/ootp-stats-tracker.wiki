@@ -1,1 +1,3 @@
-Welcome to the ootp-stats-tracker wiki!
+Click any of our pages in the sidebar to view our most recent update or previous updates.
+
+Thank you!
